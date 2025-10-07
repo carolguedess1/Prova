@@ -11,7 +11,7 @@ function Header() {
     }}>
       {/* O <Link> garante que a navegação seja rápida (SPA) */}
       <Link to="/" style={{ color: 'white', textDecoration: 'none' }}>
-        Home (Todas as Tarefas)
+        Home
       </Link>
       <Link to="/favoritos" style={{ color: 'white', textDecoration: 'none' }}>
         Favoritos
